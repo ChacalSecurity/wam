@@ -1,0 +1,1 @@
+https://mitre-attack.github.io/attack-navigator/#bundleURL=https://raw.githubusercontent.com/TU_USUARIO/wam/main/stix/wam.json&version=1&domain=wam

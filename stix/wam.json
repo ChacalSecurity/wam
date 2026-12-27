@@ -1,0 +1,3850 @@
+{
+  "type": "bundle",
+  "id": "bundle--65e13d0f-20ba-5e6a-a550-4b31dabdea4b",
+  "objects": [
+    {
+      "type": "identity",
+      "id": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "name": "ChacalSecurity",
+      "identity_class": "organization"
+    },
+    {
+      "type": "x-mitre-tactic",
+      "id": "x-mitre-tactic--fead48c4-9239-54a0-b35f-9db077410dc1",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Reconocimiento",
+      "description": "Conocer la plataforma, el protocolo y el sustrato. Origen: ATT&CK Enterprise.",
+      "x_mitre_shortname": "reconocimiento",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-TA01",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/matriz.md#reconocimiento"
+        }
+      ]
+    },
+    {
+      "type": "x-mitre-tactic",
+      "id": "x-mitre-tactic--b99999fb-f4a4-5d32-96be-ed911e3f4d43",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Acceso inicial",
+      "description": "Entrar por IT, OT, proveedor o material biológico. Origen: ATT&CK Enterprise / ICS.",
+      "x_mitre_shortname": "acceso-inicial",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-TA02",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/matriz.md#acceso-inicial"
+        }
+      ]
+    },
+    {
+      "type": "x-mitre-tactic",
+      "id": "x-mitre-tactic--2a0545a2-a589-5ba3-a738-436b7f716fc3",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Ejecución",
+      "description": "Hacer que el sistema ejecute estímulos o código. Origen: ATT&CK Enterprise / ICS.",
+      "x_mitre_shortname": "ejecucion",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-TA03",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/matriz.md#ejecuci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "x-mitre-tactic",
+      "id": "x-mitre-tactic--8bcfcd5a-5846-5057-b237-27c707e56b98",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Persistencia",
+      "description": "Mantener la influencia en el tiempo. Origen: ATT&CK Enterprise / ICS.",
+      "x_mitre_shortname": "persistencia",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-TA04",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/matriz.md#persistencia"
+        }
+      ]
+    },
+    {
+      "type": "x-mitre-tactic",
+      "id": "x-mitre-tactic--81d12e09-30f6-592c-959e-86862cc99df1",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Condicionamiento",
+      "description": "Moldear el comportamiento aprendido del sustrato; persistencia sin artefacto digital. Origen: Nueva (wetware).",
+      "x_mitre_shortname": "condicionamiento",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-TA05",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/matriz.md#condicionamiento"
+        }
+      ]
+    },
+    {
+      "type": "x-mitre-tactic",
+      "id": "x-mitre-tactic--9a990504-cf00-59da-9d69-ff6bc45e6eaf",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Evasión",
+      "description": "Ocultarse, sobre todo dentro de la variabilidad biológica. Origen: ATT&CK Enterprise / ICS.",
+      "x_mitre_shortname": "evasion",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-TA06",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/matriz.md#evasi%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "x-mitre-tactic",
+      "id": "x-mitre-tactic--a549e056-2a40-56ef-b48f-5bacfe53c2c9",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Movimiento lateral",
+      "description": "Saltar de IT a OT y de ahí a la E/S. Origen: ATT&CK Enterprise / ICS.",
+      "x_mitre_shortname": "movimiento-lateral",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-TA07",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/matriz.md#movimiento-lateral"
+        }
+      ]
+    },
+    {
+      "type": "x-mitre-tactic",
+      "id": "x-mitre-tactic--14a74b0d-2323-5a2d-8ccc-880f8b4d8bdc",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Inhibición de seguridad",
+      "description": "Anular alarmas, interlocks y límites. Origen: ATT&CK for ICS (Inhibit Response Function).",
+      "x_mitre_shortname": "inhibicion-seguridad",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-TA08",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/matriz.md#inhibici%C3%B3n-de-seguridad"
+        }
+      ]
+    },
+    {
+      "type": "x-mitre-tactic",
+      "id": "x-mitre-tactic--a8342356-fd39-5472-830c-ead35ef30a0a",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Manipulación del proceso biológico",
+      "description": "Alterar las condiciones de viabilidad o la actividad del cultivo. Origen: Nueva (wetware), inspirada en Impair Process Control (ICS).",
+      "x_mitre_shortname": "manipulacion-proceso-biologico",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-TA09",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/matriz.md#manipulaci%C3%B3n-del-proceso-biol%C3%B3gico"
+        }
+      ]
+    },
+    {
+      "type": "x-mitre-tactic",
+      "id": "x-mitre-tactic--4e68b11c-7cf8-54db-93bd-c79bebefa4e3",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Recolección",
+      "description": "Reunir grabaciones, metadatos y modelos. Origen: ATT&CK Enterprise / ICS.",
+      "x_mitre_shortname": "recoleccion",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-TA10",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/matriz.md#recolecci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "x-mitre-tactic",
+      "id": "x-mitre-tactic--92af479f-0d2a-5bb9-97a9-d5eb5a1cd550",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Exfiltración",
+      "description": "Sacar los datos. Origen: ATT&CK Enterprise.",
+      "x_mitre_shortname": "exfiltracion",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-TA11",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/matriz.md#exfiltraci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "x-mitre-tactic",
+      "id": "x-mitre-tactic--5a74736a-2f49-5b54-a274-23c394fa88e7",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Impacto",
+      "description": "Daño final: viabilidad, integridad, privacidad, negocio. Origen: ATT&CK Enterprise / ICS.",
+      "x_mitre_shortname": "impacto",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-TA12",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/matriz.md#impacto"
+        }
+      ]
+    },
+    {
+      "type": "x-mitre-matrix",
+      "id": "x-mitre-matrix--36fc1467-b7f8-558a-929b-81218f84167c",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "WAM - Wetware Adversarial Matrix",
+      "description": "Matriz de tácticas y técnicas adversarias contra sistemas de computación biológica (organoides, cultivos neuronales, WaaS). Versión 0.1. Matriz conceptual, sin parámetros operativos.",
+      "tactic_refs": [
+        "x-mitre-tactic--fead48c4-9239-54a0-b35f-9db077410dc1",
+        "x-mitre-tactic--b99999fb-f4a4-5d32-96be-ed911e3f4d43",
+        "x-mitre-tactic--2a0545a2-a589-5ba3-a738-436b7f716fc3",
+        "x-mitre-tactic--8bcfcd5a-5846-5057-b237-27c707e56b98",
+        "x-mitre-tactic--81d12e09-30f6-592c-959e-86862cc99df1",
+        "x-mitre-tactic--9a990504-cf00-59da-9d69-ff6bc45e6eaf",
+        "x-mitre-tactic--a549e056-2a40-56ef-b48f-5bacfe53c2c9",
+        "x-mitre-tactic--14a74b0d-2323-5a2d-8ccc-880f8b4d8bdc",
+        "x-mitre-tactic--a8342356-fd39-5472-830c-ead35ef30a0a",
+        "x-mitre-tactic--4e68b11c-7cf8-54db-93bd-c79bebefa4e3",
+        "x-mitre-tactic--92af479f-0d2a-5bb9-97a9-d5eb5a1cd550",
+        "x-mitre-tactic--5a74736a-2f49-5b54-a274-23c394fa88e7"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "WAM",
+          "url": "https://github.com/TU_USUARIO/wam"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--f5c142c0-e6dc-5e37-a6a9-89f474c4edfc",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Análisis de métodos publicados",
+      "description": "Extraer de artículos, tesis y pósters el modelo de MEA, el software de adquisición, la línea celular y el protocolo de cultivo.\n\nAnálogo: Search Open Websites/Domains (Enterprise).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "reconocimiento"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0101",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0101.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L0 Humano/físico"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Difícil de detectar; vigilar menciones y descargas inusuales de material suplementario.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Search Open Websites/Domains (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--5b6f510b-da7a-53f7-b41a-f22949b118af",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0101",
+      "description": "Revisar el nivel de detalle de infraestructura que se publica sin perjudicar la reproducibilidad científica.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0101",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0101.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--e5d02afa-933d-50d6-b755-c01be76ffc54",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--5b6f510b-da7a-53f7-b41a-f22949b118af",
+      "target_ref": "attack-pattern--f5c142c0-e6dc-5e37-a6a9-89f474c4edfc"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--48c7d5d8-2791-5dd8-bf33-9df3f2a30415",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Enumeración de API y SDK públicos",
+      "description": "Estudiar documentación, ejemplos y repositorios de la plataforma WaaS para inferir endpoints, permisos y límites.\n\nAnálogo: Search Open Technical Databases (Enterprise).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "reconocimiento"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0102",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0102.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L4 Nube/API"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Sondeo de endpoints no documentados o errores de autorización repetidos.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Search Open Technical Databases (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--efe5f4fc-a6bc-5876-9b29-44bdc1d6d0aa",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0102",
+      "description": "No exponer endpoints internos; documentar los límites de seguridad; programa de divulgación responsable.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0102",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0102.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--85146ccd-e52b-5dc0-9ef6-c598bd5bc3bd",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--efe5f4fc-a6bc-5876-9b29-44bdc1d6d0aa",
+      "target_ref": "attack-pattern--48c7d5d8-2791-5dd8-bf33-9df3f2a30415"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--b945a9ac-4c4d-5aa4-8c31-8365075db977",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Descubrimiento de equipos de laboratorio expuestos",
+      "description": "Localizar incubadoras, BMS o controladores de perfusión accesibles desde internet mediante buscadores de dispositivos.\n\nAnálogo: Active Scanning (Enterprise).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "reconocimiento"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0103",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0103.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Gestión de superficie de ataque externa; alertas de exposición.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Active Scanning (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--00daa6b0-88df-55a8-bbf0-4c548193106d",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0103",
+      "description": "Inventario de activos OT; ninguna interfaz de soporte vital expuesta a internet.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0103",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0103.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--ae029877-4b1f-5180-a347-3d183c5c6beb",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--00daa6b0-88df-55a8-bbf0-4c548193106d",
+      "target_ref": "attack-pattern--b945a9ac-4c4d-5aa4-8c31-8365075db977"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--06237be5-f134-5a09-a1dd-b402891fdc45",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Perfilado del personal del laboratorio",
+      "description": "Identificar investigadores con acceso a la plataforma a partir de redes profesionales, publicaciones y webs del grupo.\n\nAnálogo: Gather Victim Identity Information (Enterprise).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "reconocimiento"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0104",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0104.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L0 Humano/físico"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Difícil de detectar.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Gather Victim Identity Information (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--808a05dd-8b67-5052-99dc-46f446796aa5",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0104",
+      "description": "Concienciación específica para personal científico; mínima exposición de roles y accesos.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0104",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0104.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--16b79009-673d-5cb4-9c4d-2cdcf5780637",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--808a05dd-8b67-5052-99dc-46f446796aa5",
+      "target_ref": "attack-pattern--06237be5-f134-5a09-a1dd-b402891fdc45"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--0a7500a1-9d57-5443-80ad-bba0cf777065",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Cuentas válidas de investigador",
+      "description": "Uso de credenciales robadas, reutilizadas o compartidas por todo el equipo del laboratorio.\n\nAnálogo: Valid Accounts (Enterprise).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "acceso-inicial"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0201",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0201.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L4 Nube/API"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Inicios de sesión anómalos por hora, origen o patrón de uso.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Valid Accounts (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--946477da-92a8-5a6c-8322-92a7022e9319",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0201",
+      "description": "MFA; cuentas nominales; prohibir credenciales compartidas de equipo o de incubadora.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0201",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0201.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--c2370c3b-d7eb-5559-9d52-38f53335c4ed",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--946477da-92a8-5a6c-8322-92a7022e9319",
+      "target_ref": "attack-pattern--0a7500a1-9d57-5443-80ad-bba0cf777065"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--4a6fff24-4f78-5168-b8e0-7f4952425e11",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Phishing dirigido a personal científico",
+      "description": "Señuelos temáticos: protocolos, colaboraciones, convocatorias, revisiones de artículos.\n\nAnálogo: Phishing (Enterprise).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "acceso-inicial"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0202",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0202.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L0 Humano/físico"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Filtrado de correo; reportes de usuarios.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Phishing (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--ae6cc902-231c-52a7-a96c-c7dda5fc6a92",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0202",
+      "description": "Formación adaptada al entorno de investigación; autenticación resistente a phishing.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0202",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0202.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--78624e14-e703-5223-a6a2-aebdd481043c",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--ae6cc902-231c-52a7-a96c-c7dda5fc6a92",
+      "target_ref": "attack-pattern--4a6fff24-4f78-5168-b8e0-7f4952425e11"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--68ae9d18-bcff-5c35-9860-2225a863743c",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Compromiso del software de adquisición del fabricante",
+      "description": "Actualización o paquete troyanizado del software que controla el sistema MEA o sus dependencias de análisis.\n\nAnálogo: Supply Chain Compromise (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "acceso-inicial"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0203",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0203.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L5 Sustrato y cadena biológica"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Verificación de firmas e integridad; comportamiento anómalo tras actualizaciones.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Supply Chain Compromise (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--bdb2593f-50bb-5efb-a490-1bf072d010ef",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0203",
+      "description": "Firma de código; SBOM; actualizaciones en entorno controlado antes de producción.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0203",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0203.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--7598d814-4542-5f2e-8a32-b2d0cbca5565",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--bdb2593f-50bb-5efb-a490-1bf072d010ef",
+      "target_ref": "attack-pattern--68ae9d18-bcff-5c35-9860-2225a863743c"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--40500e2d-5554-5655-80d3-d51a68411873",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Interfaz de gestión del soporte vital expuesta",
+      "description": "Acceso a panel web o servicio remoto de incubadora, BMS o microfluídica sin autenticación robusta.\n\nAnálogo: External Remote Services / Exploit Public-Facing Application.\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "acceso-inicial"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0204",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0204.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Accesos desde orígenes externos a la red OT.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "External Remote Services / Exploit Public-Facing Application"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--9dda45a1-5a09-5a57-8b79-0b5fa622021f",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0204",
+      "description": "Segmentación; acceso solo por VPN o bastión; desactivar servicios remotos innecesarios.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0204",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0204.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--1a9264ed-443c-5081-8a1b-623bd35e150e",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--9dda45a1-5a09-5a57-8b79-0b5fa622021f",
+      "target_ref": "attack-pattern--40500e2d-5554-5655-80d3-d51a68411873"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--d2541256-601e-5f3e-8e47-e0ee136e4946",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Abuso del acceso remoto del proveedor",
+      "description": "Uso indebido del canal de soporte o mantenimiento del fabricante de los equipos.\n\nAnálogo: Trusted Relationship (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "acceso-inicial"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0205",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0205.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Sesiones de proveedor fuera de ventana acordada.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Trusted Relationship (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--63468336-cc6e-5074-96e6-cdf1f0fe0827",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0205",
+      "description": "Acceso de proveedor bajo demanda, registrado y supervisado.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0205",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0205.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--30e8ae3b-45f3-5056-824b-2880efd902ff",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--63468336-cc6e-5074-96e6-cdf1f0fe0827",
+      "target_ref": "attack-pattern--d2541256-601e-5f3e-8e47-e0ee136e4946"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--6d868def-1ba7-53b4-9699-26b9a3e5392e",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Material biológico de origen no verificado",
+      "description": "Introducción de una línea celular mal identificada, contaminada o alterada que supera los controles rutinarios.\n\nAnálogo: Supply Chain Compromise (análogo conceptual).\n\nMadurez: Plausible. Reversibilidad del impacto: Irreversible. Tiempo hasta el impacto: Semanas.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "acceso-inicial"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0206",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0206.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L5 Sustrato y cadena biológica"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Autenticación de líneas celulares; control de calidad de lotes.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Irreversible",
+      "x_wam_tiempo_impacto": "Semanas",
+      "x_wam_analogo": "Supply Chain Compromise (análogo conceptual)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--eca33ab4-886c-5e72-89d3-8a70ac66f149",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0206",
+      "description": "Proveedores acreditados; cadena de custodia documentada desde el donante.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0206",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0206.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--83ee209e-a46a-5c49-8662-278d21e4b420",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--eca33ab4-886c-5e72-89d3-8a70ac66f149",
+      "target_ref": "attack-pattern--6d868def-1ba7-53b4-9699-26b9a3e5392e"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--9940c54d-3cf0-56b4-bbde-05514851e659",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Estimulación a través de la API legítima",
+      "description": "Envío de patrones de estímulo con credenciales válidas, indistinguible a nivel de protocolo de un experimento real.\n\nAnálogo: Unauthorized Command Message (ICS).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "ejecucion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0301",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0301.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L4 Nube/API"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Perfiles de uso por usuario; revisión de protocolos ejecutados.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Unauthorized Command Message (ICS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--ce60aed0-0f69-5d63-967f-5ce7daef18da",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0301",
+      "description": "Límites de estimulación aplicados en servidor; aprobación previa de protocolos.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0301",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0301.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--a8238e14-5aed-5590-97b9-cf458cccff4a",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--ce60aed0-0f69-5d63-967f-5ce7daef18da",
+      "target_ref": "attack-pattern--9940c54d-3cf0-56b4-bbde-05514851e659"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--0abd896f-4893-5755-a10f-db83b0620680",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Código malicioso en notebook o pipeline del experimento",
+      "description": "Scripts compartidos o plantillas modificadas que ejecutan acciones no deseadas sobre la plataforma.\n\nAnálogo: Command and Scripting Interpreter (Enterprise).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "ejecucion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0302",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0302.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L4 Nube/API"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Revisión de cambios en repositorios de experimentos.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Command and Scripting Interpreter (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--b7191812-274c-5fc5-b681-e526c8a9bfd1",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0302",
+      "description": "Revisión de código; entornos de ejecución aislados; dependencias fijadas.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0302",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0302.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--e4e55843-2be2-5f72-999a-119ba5d088a5",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--b7191812-274c-5fc5-b681-e526c8a9bfd1",
+      "target_ref": "attack-pattern--0abd896f-4893-5755-a10f-db83b0620680"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--100cf49a-662f-5f93-a22e-b2943087eb08",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Comandos no autorizados al controlador de soporte vital",
+      "description": "Órdenes al controlador ambiental o de perfusión desde un origen no legítimo.\n\nAnálogo: Unauthorized Command Message (ICS).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "ejecucion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0303",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0303.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Monitorización de tráfico OT; comandos fuera de horario o de origen inesperado.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Unauthorized Command Message (ICS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--02bb1b17-da9b-5a56-adb1-52de67d448d7",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0303",
+      "description": "Autenticación de comandos; listas blancas de origen; enclavamientos físicos.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0303",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0303.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--96755d9d-3938-5094-b921-6790695db0e8",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--02bb1b17-da9b-5a56-adb1-52de67d448d7",
+      "target_ref": "attack-pattern--100cf49a-662f-5f93-a22e-b2943087eb08"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--6134149b-144e-5a14-a670-9d9e72ddc8f4",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Estimulación programada recurrente",
+      "description": "Tareas que reactivan periódicamente un patrón de estímulos.\n\nAnálogo: Scheduled Task/Job (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "persistencia"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0401",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0401.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L4 Nube/API"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Inventario y revisión periódica de tareas programadas.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Scheduled Task/Job (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--20fe616c-dd97-5d81-8fa5-4198391ad009",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0401",
+      "description": "Caducidad obligatoria de tareas; aprobación de tareas recurrentes.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0401",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0401.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--e810794c-d3c7-5375-affc-675bdb503225",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--20fe616c-dd97-5d81-8fa5-4198391ad009",
+      "target_ref": "attack-pattern--6134149b-144e-5a14-a670-9d9e72ddc8f4"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--7470ab64-4a35-557a-9b58-379cb5dd9842",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Modificación persistente del decodificador",
+      "description": "Alteración del modelo o la parametrización de lectura que sobrevive a reinicios y redespliegues.\n\nAnálogo: Backdoor ML Model (ATLAS).\n\nMadurez: Plausible. Reversibilidad del impacto: Reversible. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "persistencia"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0402",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0402.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L3 Decodificación"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Hash y versionado de modelos; pruebas de referencia.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Reversible",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Backdoor ML Model (ATLAS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--f1f5a203-0027-52c1-a425-bee834a18660",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0402",
+      "description": "Firma de modelos; despliegue controlado; separación de entornos.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0402",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0402.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--d0178da9-1a19-5adb-ba94-9d417ce8267d",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--f1f5a203-0027-52c1-a425-bee834a18660",
+      "target_ref": "attack-pattern--7470ab64-4a35-557a-9b58-379cb5dd9842"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--ef45e2e0-1b51-5b40-8991-928d08f072a9",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Modificación del firmware del controlador de E/S",
+      "description": "Firmware alterado en el controlador del MEA que mantiene el control aunque se reinstale el software.\n\nAnálogo: Modify Program / System Firmware.\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "persistencia"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0403",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0403.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L2 Interfaz E/S"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Verificación de integridad del firmware.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Modify Program / System Firmware"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--cf592289-dc1f-58ca-929f-9a7a39aa5956",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0403",
+      "description": "Arranque verificado; actualizaciones firmadas.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0403",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0403.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--3ebf46e3-3058-503e-9442-e786cf86e697",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--cf592289-dc1f-58ca-929f-9a7a39aa5956",
+      "target_ref": "attack-pattern--ef45e2e0-1b51-5b40-8991-928d08f072a9"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--9ed6cc1a-9dfb-5346-ba6a-4c8bfe643ae0",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Cuenta o token de servicio residual",
+      "description": "Credenciales de servicio o tokens de API olvidados que mantienen el acceso.\n\nAnálogo: Create Account / Valid Accounts (Enterprise).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "persistencia"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0404",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0404.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L4 Nube/API"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Auditoría de cuentas y tokens activos.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Create Account / Valid Accounts (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--dbf559ed-0be5-5fec-9137-c61d90e63378",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0404",
+      "description": "Rotación y caducidad de tokens; mínimo privilegio.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0404",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0404.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--968ff343-38d8-55ce-a94b-fd43269ddcc9",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--dbf559ed-0be5-5fec-9137-c61d90e63378",
+      "target_ref": "attack-pattern--9ed6cc1a-9dfb-5346-ba6a-4c8bfe643ae0"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--9d88a6f8-656c-5820-8920-100ecec5a653",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Sesgo plástico inducido",
+      "description": "Patrones repetidos que dejan en el cultivo una preferencia aprendida que persiste aunque se limpie todo el software.\n\nAnálogo: Poison Training Data (ATLAS, análogo conceptual).\n\nMadurez: Especulativo. Reversibilidad del impacto: Parcial. Tiempo hasta el impacto: Días.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "condicionamiento"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0501",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0501.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L5 Sustrato y cadena biológica"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Pruebas de respuesta de referencia periódicas frente a una línea base registrada.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Especulativo",
+      "x_wam_reversibilidad": "Parcial",
+      "x_wam_tiempo_impacto": "Días",
+      "x_wam_analogo": "Poison Training Data (ATLAS, análogo conceptual)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--7b297bd1-d08e-5fbf-b7e9-775f9f0bd2ba",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0501",
+      "description": "Protocolos de estimulación aprobados; registro inmutable de todo estímulo aplicado.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0501",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0501.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--86677334-8262-5621-917e-747d41c9ac0a",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--7b297bd1-d08e-5fbf-b7e9-775f9f0bd2ba",
+      "target_ref": "attack-pattern--9d88a6f8-656c-5820-8920-100ecec5a653"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--951594da-9819-5afd-a9c5-7f11b11a1b74",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Erosión del aprendizaje previo",
+      "description": "Borrar el entrenamiento acumulado sin matar el cultivo, de modo que parece fatiga o pérdida natural de rendimiento.\n\nAnálogo: Erode ML Model Integrity (ATLAS).\n\nMadurez: Plausible. Reversibilidad del impacto: Parcial. Tiempo hasta el impacto: Días.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "condicionamiento"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0502",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0502.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L5 Sustrato y cadena biológica"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Caídas de rendimiento correlacionadas con actividad de estimulación inusual.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Parcial",
+      "x_wam_tiempo_impacto": "Días",
+      "x_wam_analogo": "Erode ML Model Integrity (ATLAS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--61365aaf-9724-5716-aa8d-671c806c9389",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0502",
+      "description": "Líneas base de rendimiento; control de acceso a los bucles de entrenamiento.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0502",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0502.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--17666d7a-d723-513f-97f0-02538a4a3b9a",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--61365aaf-9724-5716-aa8d-671c806c9389",
+      "target_ref": "attack-pattern--951594da-9819-5afd-a9c5-7f11b11a1b74"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--8268c17f-0790-5123-8f6f-92ca611716f9",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Envenenamiento del bucle de retroalimentación",
+      "description": "Alterar la señal de feedback que recibe el cultivo durante el entrenamiento para que aprenda la tarea equivocada.\n\nAnálogo: Poison Training Data (ATLAS).\n\nMadurez: Plausible. Reversibilidad del impacto: Parcial. Tiempo hasta el impacto: Días.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "condicionamiento"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0503",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0503.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L3 Decodificación"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Verificación independiente de la señal de recompensa; auditoría del entorno de entrenamiento.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Parcial",
+      "x_wam_tiempo_impacto": "Días",
+      "x_wam_analogo": "Poison Training Data (ATLAS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--dae107bf-53e1-5e1e-8432-793391d02f0e",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0503",
+      "description": "Integridad de la lógica de feedback; separación de funciones.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0503",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0503.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--e5df369a-7123-59fd-a31d-b4ffb79125ef",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--dae107bf-53e1-5e1e-8432-793391d02f0e",
+      "target_ref": "attack-pattern--8268c17f-0790-5123-8f6f-92ca611716f9"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--f5e2bec9-b960-5d66-90eb-cc81056b5a4a",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Desensibilización selectiva",
+      "description": "Reducir la respuesta de una región o canal a ciertas entradas para crear un punto ciego funcional.\n\nAnálogo: Craft Adversarial Data (ATLAS, análogo conceptual).\n\nMadurez: Especulativo. Reversibilidad del impacto: Parcial. Tiempo hasta el impacto: Semanas.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "condicionamiento"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0504",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0504.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L5 Sustrato y cadena biológica"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Mapas de respuesta por canal comparados en el tiempo.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Especulativo",
+      "x_wam_reversibilidad": "Parcial",
+      "x_wam_tiempo_impacto": "Semanas",
+      "x_wam_analogo": "Craft Adversarial Data (ATLAS, análogo conceptual)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--e95e031d-fcc5-5bf6-9565-fa29b14c8ebd",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0504",
+      "description": "Pruebas periódicas de cobertura de entradas.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0504",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0504.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--32971f98-2456-5fcb-866c-7e5e7cb1962c",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--e95e031d-fcc5-5bf6-9565-fa29b14c8ebd",
+      "target_ref": "attack-pattern--f5e2bec9-b960-5d66-90eb-cc81056b5a4a"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--3aa9ab29-777b-588f-bf80-392447bf17ff",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Degradación lenta enmascarada como deriva biológica",
+      "description": "Desviación gradual de parámetros ambientales que el personal atribuye a variabilidad entre lotes o envejecimiento del cultivo.\n\nAnálogo: Modify Parameter / Spoof Reporting Message (ICS).\n\nMadurez: Plausible. Reversibilidad del impacto: Irreversible. Tiempo hasta el impacto: Días.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "evasion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0601",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0601.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Sensores redundantes independientes; correlación entre telemetría ambiental y marcadores de viabilidad; registro de cambios de setpoint.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Irreversible",
+      "x_wam_tiempo_impacto": "Días",
+      "x_wam_analogo": "Modify Parameter / Spoof Reporting Message (ICS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--10920153-0240-5608-b544-0414928e7455",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0601",
+      "description": "Límites físicos por hardware no modificables por red; control de cambios con doble aprobación.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0601",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0601.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--cf8af8e8-97e8-5b5b-9387-3cdd054e7583",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--10920153-0240-5608-b544-0414928e7455",
+      "target_ref": "attack-pattern--3aa9ab29-777b-588f-bf80-392447bf17ff"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--11f806e9-5e5d-5fe4-877d-094e7600f4ad",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Falsificación o repetición de telemetría",
+      "description": "Mostrar valores normales mientras las condiciones reales cambian, al estilo de Stuxnet.\n\nAnálogo: Spoof Reporting Message (ICS).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "evasion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0602",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0602.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Sensores redundantes de otro fabricante; comprobaciones físicas manuales.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Spoof Reporting Message (ICS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--15d0f47e-85f6-52ca-91a8-6dd974a7145c",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0602",
+      "description": "Telemetría autenticada; medición independiente de variables críticas.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0602",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0602.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--5ac44a03-3eb0-5f24-a599-253350ec9869",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--15d0f47e-85f6-52ca-91a8-6dd974a7145c",
+      "target_ref": "attack-pattern--11f806e9-5e5d-5fe4-877d-094e7600f4ad"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--35af1372-eb9e-5475-9c01-cbd57760deec",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Operación por debajo de los umbrales de alarma",
+      "description": "Mantener cada cambio dentro de la tolerancia para no disparar alarmas, acumulando efecto.\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "evasion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0603",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0603.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Análisis de tendencias, no solo de umbrales.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "—"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--c077f054-c042-5a10-bc92-ac556f678736",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0603",
+      "description": "Detección de deriva acumulada; alarmas por tasa de cambio.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0603",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0603.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--75810f84-de73-5941-8408-4c5f1d2f7592",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--c077f054-c042-5a10-bc92-ac556f678736",
+      "target_ref": "attack-pattern--35af1372-eb9e-5475-9c01-cbd57760deec"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--cd0f3255-31d1-501f-9f15-b1e6eeb889ff",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Ocultación en la variabilidad entre lotes",
+      "description": "Hacer coincidir el efecto con cambios de lote de medio o de células para atribuirlo a variabilidad natural.\n\nAnálogo: Masquerading (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "evasion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0604",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0604.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L5 Sustrato y cadena biológica"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Registro detallado de lotes; comparación entre cultivos paralelos.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Masquerading (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--62cdbca9-cc4f-5536-92c1-53844bc75bcb",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0604",
+      "description": "Cultivos de control; trazabilidad de lotes.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0604",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0604.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--a61f7e87-8c82-55ca-916a-c8cb1ba2a809",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--62cdbca9-cc4f-5536-92c1-53844bc75bcb",
+      "target_ref": "attack-pattern--cd0f3255-31d1-501f-9f15-b1e6eeb889ff"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--3e18130b-3533-5b33-a892-5e5f6395d29a",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Borrado o alteración de registros",
+      "description": "Eliminar o modificar logs de estimulación, accesos o telemetría.\n\nAnálogo: Indicator Removal (Enterprise).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "evasion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0605",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0605.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L4 Nube/API"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Huecos o inconsistencias en los registros.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Indicator Removal (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--87433a71-7bb7-575a-a576-82f10fa16b00",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0605",
+      "description": "Registros de solo anexión encadenados con hash; copia externa.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0605",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0605.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--c2bca4e9-81a7-5b22-b9b7-784aecc94b55",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--87433a71-7bb7-575a-a576-82f10fa16b00",
+      "target_ref": "attack-pattern--3e18130b-3533-5b33-a892-5e5f6395d29a"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--cb6dc229-a3bc-5cd5-bf84-f3cfcff7d059",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Salto de la red corporativa a la del laboratorio",
+      "description": "Uso de un equipo comprometido de oficina para alcanzar la red donde están los sistemas de soporte vital.\n\nAnálogo: Remote Services (Enterprise).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "movimiento-lateral"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0701",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0701.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Tráfico entre zonas IT y OT no previsto.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Remote Services (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--617b1d74-5e2a-514a-bc68-64d581b8fdfa",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0701",
+      "description": "Segmentación por zonas y conductos (IEC 62443); bastiones.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0701",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0701.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--4a7d9bf1-155b-56a7-aa2d-3b98fa688e13",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--617b1d74-5e2a-514a-bc68-64d581b8fdfa",
+      "target_ref": "attack-pattern--cb6dc229-a3bc-5cd5-bf84-f3cfcff7d059"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--d9ccc6b5-034c-5af5-99e2-b98692e8ba81",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Pivotaje del equipo de adquisición al controlador de E/S",
+      "description": "Del PC de adquisición al controlador del MEA o a otros instrumentos conectados.\n\nAnálogo: Remote Services / Lateral Tool Transfer.\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "movimiento-lateral"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0702",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0702.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L2 Interfaz E/S"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Conexiones nuevas entre instrumentos.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Remote Services / Lateral Tool Transfer"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--c25f2c43-10cf-565e-99c3-f9fa2bb975d3",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0702",
+      "description": "Aislamiento de instrumentos; listas blancas de comunicación.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0702",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0702.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--4d08ad6a-7e92-5b4d-9b23-b22654163673",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--c25f2c43-10cf-565e-99c3-f9fa2bb975d3",
+      "target_ref": "attack-pattern--d9ccc6b5-034c-5af5-99e2-b98692e8ba81"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--b8c8e14a-c72b-589e-92c1-ac373bedc488",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Escape del aislamiento multiinquilino",
+      "description": "Pasar de la cuenta de un cliente a cultivos o datos de otros clientes en una plataforma compartida.\n\nAnálogo: Exploitation for Privilege Escalation (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "movimiento-lateral"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0703",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0703.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L4 Nube/API"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Accesos a recursos de otros inquilinos.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Exploitation for Privilege Escalation (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--f243dc9f-b3d1-58eb-a8f0-ed24d338a23a",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0703",
+      "description": "Aislamiento fuerte por inquilino; pruebas de intrusión de la plataforma.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0703",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0703.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--d503849d-5cb4-508a-ac2a-75813949958d",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--f243dc9f-b3d1-58eb-a8f0-ed24d338a23a",
+      "target_ref": "attack-pattern--b8c8e14a-c72b-589e-92c1-ac373bedc488"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--1e51dfa2-a353-5fe6-8032-76549c442d87",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Modificación de umbrales de alarma",
+      "description": "Ampliar los rangos tolerados para que una condición peligrosa no genere alarma.\n\nAnálogo: Modify Alarm Settings (ICS).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "inhibicion-seguridad"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0801",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0801.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Auditoría de cambios de configuración de alarmas.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Modify Alarm Settings (ICS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--f4743315-5b2f-5a9a-96fb-5c719c96812f",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0801",
+      "description": "Umbrales protegidos y versionados; doble aprobación.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0801",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0801.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--a97f72ba-38b2-5c43-8626-edb0922751c4",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--f4743315-5b2f-5a9a-96fb-5c719c96812f",
+      "target_ref": "attack-pattern--1e51dfa2-a353-5fe6-8032-76549c442d87"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--f0385411-e0fd-585b-bebe-6106d3d3db5e",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Anulación de interlocks implementados por software",
+      "description": "Desactivar o reescribir la lógica que impide sobrepasar condiciones de viabilidad.\n\nAnálogo: Modify Program (ICS).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "inhibicion-seguridad"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0802",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0802.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Integridad de la lógica de control.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Modify Program (ICS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--dc4ec22b-9dd3-5eb6-9d33-96b5fd3a76e1",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0802",
+      "description": "Interlocks físicos por hardware, independientes de la red.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0802",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0802.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--10c0ea8b-d680-5d37-9f99-32e9d3179989",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--dc4ec22b-9dd3-5eb6-9d33-96b5fd3a76e1",
+      "target_ref": "attack-pattern--f0385411-e0fd-585b-bebe-6106d3d3db5e"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--c277dd06-5d2f-5c39-bad0-87164f26cdb3",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Supresión de notificaciones",
+      "description": "Impedir que las alarmas lleguen al personal (correo, SMS, panel).\n\nAnálogo: Alarm Suppression / Block Reporting Message (ICS).\n\nMadurez: Demostrado (análogo). Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "inhibicion-seguridad"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0803",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0803.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Pruebas periódicas del canal de alarmas; latidos de vida (heartbeat).",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Demostrado (análogo)",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Alarm Suppression / Block Reporting Message (ICS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--9a6cc314-f7d3-543e-9735-5a47494b2050",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0803",
+      "description": "Canal de alarma redundante e independiente.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0803",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0803.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--bca35f03-fc4a-501d-8b11-ff86a6721050",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--9a6cc314-f7d3-543e-9735-5a47494b2050",
+      "target_ref": "attack-pattern--c277dd06-5d2f-5c39-bad0-87164f26cdb3"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--4f43b092-242e-5ecd-b613-b5fc9ebda12a",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Desactivación de límites de estimulación",
+      "description": "Eliminar topes de amplitud, frecuencia o duración aplicados solo por software.\n\nAnálogo: Impair Defenses (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "inhibicion-seguridad"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0804",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0804.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L2 Interfaz E/S"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Auditoría de configuración del estimulador.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Impair Defenses (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--f2ee2225-723f-57cf-a0ed-ddb07a30eefc",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0804",
+      "description": "Límites aplicados en el hardware del estimulador.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0804",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0804.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--1f032ae5-897c-5315-99b6-9ae788f40bfe",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--f2ee2225-723f-57cf-a0ed-ddb07a30eefc",
+      "target_ref": "attack-pattern--4f43b092-242e-5ecd-b613-b5fc9ebda12a"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--fd848a5d-4ee9-57d1-847e-6d90694c566d",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Desviación de parámetros ambientales",
+      "description": "Alterar las condiciones de las que depende la viabilidad del cultivo.\n\nAnálogo: Modify Parameter (ICS).\n\nMadurez: Plausible. Reversibilidad del impacto: Irreversible. Tiempo hasta el impacto: Horas.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "manipulacion-proceso-biologico"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0901",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0901.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Sensores redundantes; correlación con marcadores de viabilidad.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Irreversible",
+      "x_wam_tiempo_impacto": "Horas",
+      "x_wam_analogo": "Modify Parameter (ICS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--5c6d1844-3ea7-5f1d-bf3d-873300f7264a",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0901",
+      "description": "Límites físicos por hardware; alarmas independientes.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0901",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0901.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--6054721e-1ee4-5584-9450-33877d866317",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--5c6d1844-3ea7-5f1d-bf3d-873300f7264a",
+      "target_ref": "attack-pattern--fd848a5d-4ee9-57d1-847e-6d90694c566d"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--1e3abe74-a501-5b32-aafe-9ec1ae8599a8",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Alteración de la perfusión o del aporte de nutrientes",
+      "description": "Modificar el funcionamiento de bombas o microfluídica que alimentan el cultivo.\n\nAnálogo: Manipulation of Control (ICS).\n\nMadurez: Plausible. Reversibilidad del impacto: Irreversible. Tiempo hasta el impacto: Horas.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "manipulacion-proceso-biologico"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0902",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0902.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Medición independiente de caudal; inspección visual.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Irreversible",
+      "x_wam_tiempo_impacto": "Horas",
+      "x_wam_analogo": "Manipulation of Control (ICS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--9c841006-d4b5-5a97-a9f6-8b820e053d13",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0902",
+      "description": "Topes mecánicos; supervisión de caudal independiente.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0902",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0902.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--40487173-1f1c-5f3b-a1b2-2600ffcffd27",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--9c841006-d4b5-5a97-a9f6-8b820e053d13",
+      "target_ref": "attack-pattern--1e3abe74-a501-5b32-aafe-9ec1ae8599a8"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--9ad46050-2d2d-5b24-a6e2-9c98c45d6afc",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Sobreestimulación del cultivo",
+      "description": "Aplicar estímulos fuera del rango seguro hasta dañar el tejido.\n\nAnálogo: Manipulation of Control (ICS).\n\nMadurez: Plausible. Reversibilidad del impacto: Irreversible. Tiempo hasta el impacto: Horas.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "manipulacion-proceso-biologico"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0903",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0903.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L2 Interfaz E/S"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Monitorización de la carga de estimulación aplicada.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Irreversible",
+      "x_wam_tiempo_impacto": "Horas",
+      "x_wam_analogo": "Manipulation of Control (ICS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--fefa7df0-8ec3-56c3-9ac0-4ab9f8f9eaf8",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0903",
+      "description": "Límites de estimulación en hardware; aprobación de protocolos.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0903",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0903.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--8a06304b-c0ca-5a6a-8822-db2ed63dcb26",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--fefa7df0-8ec3-56c3-9ac0-4ab9f8f9eaf8",
+      "target_ref": "attack-pattern--9ad46050-2d2d-5b24-a6e2-9c98c45d6afc"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--3892f873-ba6a-539f-87d3-dd4c5e4f6a08",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Desincronización de ciclos de mantenimiento",
+      "description": "Omitir o retrasar cambios de medio u otras tareas automatizadas de mantenimiento.\n\nAnálogo: Modify Parameter (ICS).\n\nMadurez: Plausible. Reversibilidad del impacto: Irreversible. Tiempo hasta el impacto: Días.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "manipulacion-proceso-biologico"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0904",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0904.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Conciliación entre registro de tareas y consumo real de material.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Irreversible",
+      "x_wam_tiempo_impacto": "Días",
+      "x_wam_analogo": "Modify Parameter (ICS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--46eccff8-7f1f-5c9d-ab1a-21484b4db046",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0904",
+      "description": "Calendario de mantenimiento protegido; verificación manual.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0904",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0904.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--f7b6d976-7825-5a17-8a53-25aeb53b346f",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--46eccff8-7f1f-5c9d-ab1a-21484b4db046",
+      "target_ref": "attack-pattern--3892f873-ba6a-539f-87d3-dd4c5e4f6a08"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--0fee20b4-48c5-57af-8db8-e6b7c31289d5",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Alteración de las condiciones de esterilidad",
+      "description": "Interferir en flujo de aire, filtración o accesos para favorecer una contaminación.\n\nAnálogo: Manipulation of Control (ICS).\n\nMadurez: Plausible. Reversibilidad del impacto: Irreversible. Tiempo hasta el impacto: Días.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "manipulacion-proceso-biologico"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T0905",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0905.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Monitorización ambiental de partículas y control microbiológico.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Irreversible",
+      "x_wam_tiempo_impacto": "Días",
+      "x_wam_analogo": "Manipulation of Control (ICS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--b497699b-8afd-5452-a24f-cd99b840c9ff",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T0905",
+      "description": "Controles físicos independientes; registro de accesos.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M0905",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T0905.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--71b63c33-1d29-5599-833c-80d1a0f9ec30",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--b497699b-8afd-5452-a24f-cd99b840c9ff",
+      "target_ref": "attack-pattern--0fee20b4-48c5-57af-8db8-e6b7c31289d5"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--65c2ec70-b963-5581-a03e-8ea1cf26d479",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Recolección de grabaciones electrofisiológicas",
+      "description": "Acceso masivo a las grabaciones de actividad del cultivo.\n\nAnálogo: Data from Information Repositories (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "recoleccion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1001",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1001.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L2 Interfaz E/S"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Volumen anómalo de lecturas.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Data from Information Repositories (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--4fee42c2-f604-510c-9561-5d9580ebe6b0",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1001",
+      "description": "Control de acceso por proyecto; cifrado en reposo.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1001",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1001.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--8d38aaba-7ac9-5e39-8f84-7c739b4cdb17",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--4fee42c2-f604-510c-9561-5d9580ebe6b0",
+      "target_ref": "attack-pattern--65c2ec70-b963-5581-a03e-8ea1cf26d479"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--023a97a5-237b-5d07-a875-7288c2383991",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Recolección de metadatos del donante y de la línea",
+      "description": "Obtención de datos del donante y de la línea celular (datos genéticos, art. 9 RGPD).\n\nAnálogo: Data from Information Repositories (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "recoleccion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1002",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1002.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L5 Sustrato y cadena biológica"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Accesos a registros de donantes fuera de rol.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Data from Information Repositories (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--5c6a5632-6759-5ec3-8743-657c7d2472d8",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1002",
+      "description": "Seudonimización; minimización; acceso restringido.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1002",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1002.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--f5ffaa11-37ae-5da5-abdc-5a4434bdf565",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--5c6a5632-6759-5ec3-8743-657c7d2472d8",
+      "target_ref": "attack-pattern--023a97a5-237b-5d07-a875-7288c2383991"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--e274a3c7-801b-5829-bb61-ad609e9d515e",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Recolección del decodificador",
+      "description": "Copia de pesos, configuración y código de la capa de lectura.\n\nAnálogo: Data from Information Repositories (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "recoleccion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1003",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1003.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L3 Decodificación"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Accesos al registro de modelos.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Data from Information Repositories (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--4057c00b-7424-52e2-87c1-a92d29ba6e47",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1003",
+      "description": "Control de acceso al registro de modelos; cifrado.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1003",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1003.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--ef65bdc0-0c67-5a59-b2ee-35f12337196b",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--4057c00b-7424-52e2-87c1-a92d29ba6e47",
+      "target_ref": "attack-pattern--e274a3c7-801b-5829-bb61-ad609e9d515e"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--509f7f7f-f40c-5074-8922-6a7741cc96ff",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Recolección de protocolos de entrenamiento",
+      "description": "Obtención de los protocolos que constituyen la propiedad intelectual del laboratorio.\n\nAnálogo: Data from Information Repositories (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "recoleccion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1004",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1004.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L4 Nube/API"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Accesos inusuales a repositorios de protocolos.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Data from Information Repositories (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--d3428f22-d258-547d-a53b-26917bae1e75",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1004",
+      "description": "Clasificación de la información; control de acceso.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1004",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1004.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--e0f71ab7-234a-5ea6-a8fb-5d3aade66a17",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--d3428f22-d258-547d-a53b-26917bae1e75",
+      "target_ref": "attack-pattern--509f7f7f-f40c-5074-8922-6a7741cc96ff"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--e2221158-27eb-5c97-923a-49690bcfdee6",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Exfiltración por la API de la plataforma",
+      "description": "Uso de las funciones legítimas de exportación para sacar datos.\n\nAnálogo: Exfiltration Over Web Service (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "exfiltracion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1101",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1101.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L4 Nube/API"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Volúmenes de exportación anómalos.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Exfiltration Over Web Service (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--d69a698e-d86a-5694-a5e8-0c8d84eda6ad",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1101",
+      "description": "Cuotas de exportación; DLP; alertas por volumen.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1101",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1101.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--0caef599-aea2-5944-a8ed-1d2c1bb5b971",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--d69a698e-d86a-5694-a5e8-0c8d84eda6ad",
+      "target_ref": "attack-pattern--e2221158-27eb-5c97-923a-49690bcfdee6"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--685b31d4-3fc3-5aa3-b4be-5fbfba5a0295",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Clonado funcional por consultas",
+      "description": "Reconstruir lo aprendido por el sistema consultándolo de forma masiva.\n\nAnálogo: Exfiltration via ML Inference API (ATLAS).\n\nMadurez: Especulativo. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "exfiltracion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1102",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1102.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L3 Decodificación"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Patrones de consulta sistemáticos.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Especulativo",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "Exfiltration via ML Inference API (ATLAS)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--84f3ada2-186b-518a-a701-0361d9b97982",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1102",
+      "description": "Limitación de consultas; detección de extracción.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1102",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1102.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--fc8ff041-7370-500f-9358-b644a4640ddb",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--84f3ada2-186b-518a-a701-0361d9b97982",
+      "target_ref": "attack-pattern--685b31d4-3fc3-5aa3-b4be-5fbfba5a0295"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--01fbfcfd-d174-55e5-a57c-2eab762fb43c",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Canal lateral de consumo o telemetría",
+      "description": "Inferir actividad o resultados a partir del consumo energético o de la telemetría de equipos de soporte.\n\nMadurez: Especulativo. Reversibilidad del impacto: No aplica. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "exfiltracion"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1103",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1103.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L1 Soporte vital"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Difícil de detectar.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Especulativo",
+      "x_wam_reversibilidad": "No aplica",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "—"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--cf7dee04-88b2-585c-95f2-f0e2b846d114",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1103",
+      "description": "Minimizar la telemetría expuesta; aislamiento.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1103",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1103.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--e2f59b98-ce66-5742-9b47-97708ccbb27f",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--cf7dee04-88b2-585c-95f2-f0e2b846d114",
+      "target_ref": "attack-pattern--01fbfcfd-d174-55e5-a57c-2eab762fb43c"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--a556cad4-df5c-5491-a023-65a49639008d",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "DoS fisiológico: muerte del cultivo",
+      "description": "Pérdida total del sustrato vivo.\n\nAnálogo: Loss of Availability / Data Destruction.\n\nMadurez: Plausible. Reversibilidad del impacto: Irreversible. Tiempo hasta el impacto: Horas.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "impacto"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1201",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1201.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L5 Sustrato y cadena biológica"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Marcadores de viabilidad; inspección del cultivo.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Irreversible",
+      "x_wam_tiempo_impacto": "Horas",
+      "x_wam_analogo": "Loss of Availability / Data Destruction"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--e08a24da-60a3-5233-8a9a-f79adef2b6ee",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1201",
+      "description": "Cultivos de respaldo; enclavamientos físicos; plan de respuesta.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1201",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1201.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--688eac9c-ffef-591c-9b3b-64bea23cfcd1",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--e08a24da-60a3-5233-8a9a-f79adef2b6ee",
+      "target_ref": "attack-pattern--a556cad4-df5c-5491-a023-65a49639008d"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--2bc3372d-32bf-59d8-a66c-8b28b82105b2",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Resultados de cómputo falsos pero verosímiles",
+      "description": "El sistema sigue funcionando pero entrega resultados manipulados que nadie cuestiona.\n\nAnálogo: Manipulation of View (ICS) / Data Manipulation (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: Parcial. Tiempo hasta el impacto: Días.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "impacto"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1202",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1202.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L3 Decodificación"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Validación cruzada con cultivos de control o modelos de referencia.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Parcial",
+      "x_wam_tiempo_impacto": "Días",
+      "x_wam_analogo": "Manipulation of View (ICS) / Data Manipulation (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--669cdd20-83fa-5b3f-b650-04437b9aed65",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1202",
+      "description": "Pruebas de referencia; integridad del decodificador.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1202",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1202.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--cca12797-7c3f-5c84-a869-adeafde79ce9",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--669cdd20-83fa-5b3f-b650-04437b9aed65",
+      "target_ref": "attack-pattern--2bc3372d-32bf-59d8-a66c-8b28b82105b2"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--91866359-f600-58b5-929c-5d084a4b9779",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Pérdida del entrenamiento acumulado",
+      "description": "Se pierden meses de entrenamiento aunque el cultivo sobreviva.\n\nAnálogo: Data Destruction (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: Parcial. Tiempo hasta el impacto: Días.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "impacto"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1203",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1203.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L5 Sustrato y cadena biológica"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Líneas base de rendimiento.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Parcial",
+      "x_wam_tiempo_impacto": "Días",
+      "x_wam_analogo": "Data Destruction (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--21d198ea-a56e-5495-8f48-19a93175cb3e",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1203",
+      "description": "Protocolos de entrenamiento documentados para reentrenar; cultivos redundantes.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1203",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1203.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--d13770a5-ef56-5523-a9dd-86e8ad883f4a",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--21d198ea-a56e-5495-8f48-19a93175cb3e",
+      "target_ref": "attack-pattern--91866359-f600-58b5-929c-5d084a4b9779"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--8038f413-f90e-5700-a1d6-6929c0889478",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Exposición de datos genéticos del donante",
+      "description": "Divulgación de datos del donante; el daño a su privacidad no tiene vuelta atrás.\n\nMadurez: Plausible. Reversibilidad del impacto: Irreversible. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "impacto"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1204",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1204.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L5 Sustrato y cadena biológica"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Monitorización de accesos y fugas.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Irreversible",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "—"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--531876b8-9c03-55e4-ab58-34470433d75a",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1204",
+      "description": "Seudonimización; minimización; consentimiento informado que contemple este riesgo.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1204",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1204.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--59d541e3-d496-5bdc-b35c-0293ff4b16e8",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--531876b8-9c03-55e4-ab58-34470433d75a",
+      "target_ref": "attack-pattern--8038f413-f90e-5700-a1d6-6929c0889478"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--b9d1bcdd-ce0b-556a-ae82-781099092b8c",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Robo de propiedad intelectual",
+      "description": "Pérdida de protocolos, modelos o know-how del laboratorio.\n\nMadurez: Plausible. Reversibilidad del impacto: Irreversible. Tiempo hasta el impacto: No aplica.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "impacto"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1205",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1205.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L4 Nube/API"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Indicadores de exfiltración.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Irreversible",
+      "x_wam_tiempo_impacto": "No aplica",
+      "x_wam_analogo": "—"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--88852c5d-9574-5e42-92c2-595e9a2025ae",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1205",
+      "description": "Clasificación y protección de la información.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1205",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1205.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--f4a81a29-5729-547f-abef-183e6a3bfdbe",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--88852c5d-9574-5e42-92c2-595e9a2025ae",
+      "target_ref": "attack-pattern--b9d1bcdd-ce0b-556a-ae82-781099092b8c"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--3f7409d6-86e2-536e-8217-d4dfaad63ceb",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Consecuencias regulatorias y reputacionales",
+      "description": "Sanciones, pérdida de financiación o de confianza tras un incidente.\n\nMadurez: Plausible. Reversibilidad del impacto: Parcial. Tiempo hasta el impacto: Semanas.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "impacto"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1206",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1206.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L0 Humano/físico"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "—",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Parcial",
+      "x_wam_tiempo_impacto": "Semanas",
+      "x_wam_analogo": "—"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--26bd414c-e82b-5e9a-bd3d-97ec0cff3427",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1206",
+      "description": "Cumplimiento normativo; plan de comunicación de incidentes.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1206",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1206.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--5791f968-c02a-5d3f-9f5d-bba791aa50c4",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--26bd414c-e82b-5e9a-bd3d-97ec0cff3427",
+      "target_ref": "attack-pattern--3f7409d6-86e2-536e-8217-d4dfaad63ceb"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--295e4108-6074-5578-9ff2-f94a961c2aac",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Pérdida de material derivado irrecuperable",
+      "description": "Destrucción de cultivos derivados de un donante cuya fuente ya no está disponible.\n\nAnálogo: Data Destruction (Enterprise).\n\nMadurez: Plausible. Reversibilidad del impacto: Irreversible. Tiempo hasta el impacto: Horas.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "wetware-adversarial-matrix",
+          "phase_name": "impacto"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-T1207",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1207.md"
+        }
+      ],
+      "x_mitre_platforms": [
+        "L5 Sustrato y cadena biológica"
+      ],
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_detection": "Inventario de material único.",
+      "x_mitre_version": "0.1",
+      "x_wam_madurez": "Plausible",
+      "x_wam_reversibilidad": "Irreversible",
+      "x_wam_tiempo_impacto": "Horas",
+      "x_wam_analogo": "Data Destruction (Enterprise)"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--f84f71dd-22bc-575e-aee7-0e7fa91f1928",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "name": "Mitigación de W-T1207",
+      "description": "Bancos de células criopreservados en ubicaciones separadas.",
+      "x_mitre_domains": [
+        "wam"
+      ],
+      "x_mitre_version": "0.1",
+      "external_references": [
+        {
+          "source_name": "wam",
+          "external_id": "W-M1207",
+          "url": "https://github.com/TU_USUARIO/wam/blob/main/docs/tecnicas/W-T1207.md#mitigaci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--62d7de90-8031-5e55-9d0b-0fcdc05e1d6b",
+      "spec_version": "2.1",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-21T14:38:04.000Z",
+      "created_by_ref": "identity--38e0cd4c-3a68-542b-bed3-ec9d298b4382",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--f84f71dd-22bc-575e-aee7-0e7fa91f1928",
+      "target_ref": "attack-pattern--295e4108-6074-5578-9ff2-f94a961c2aac"
+    }
+  ]
+}

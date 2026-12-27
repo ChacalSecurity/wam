@@ -1,0 +1,7 @@
+"codigo","capa","incluye","color"
+"L0","L0 Humano/físico","Personal del laboratorio, accesos físicos, organización, cumplimiento","#cbd5e1"
+"L1","L1 Soporte vital","Incubadoras, control de temperatura, pH y gases, perfusión, microfluídica, BMS, alarmas","#fdba74"
+"L2","L2 Interfaz E/S","MEA, estimuladores, controladores, firmware, equipo de adquisición","#fde047"
+"L3","L3 Decodificación","Modelos y algoritmos que traducen la actividad neuronal en resultados; bucles de feedback","#93c5fd"
+"L4","L4 Nube/API","Plataforma WaaS, IAM, APIs de control, notebooks, almacenamiento, registros","#5eead4"
+"L5","L5 Sustrato y cadena biológica","El cultivo vivo, sus líneas celulares, donantes, lotes, cadena de custodia y software de terceros","#86efac"

@@ -1,0 +1,1634 @@
+{
+  "name": "WAM v0.1 · Tiempo hasta el impacto",
+  "versions": {
+    "attack": "1",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "domain": "wam",
+  "customDataURL": "https://raw.githubusercontent.com/TU_USUARIO/wam/main/stix/wam.json",
+  "description": "Puntuación: 4 minutos, 3 horas, 2 días, 1 semanas, 0 no aplica.",
+  "sorting": 3,
+  "layout": {
+    "layout": "side",
+    "aggregateFunction": "average",
+    "showID": true,
+    "showName": true,
+    "showAggregateScores": false,
+    "countUnscored": false,
+    "expandedSubtechniques": "none"
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "W-T0101",
+      "tactic": "reconocimiento",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L0 Humano/físico"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Search Open Websites/Domains (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Extraer de artículos, tesis y pósters el modelo de MEA, el software de adquisición, la línea celular y el protocolo de cultivo."
+    },
+    {
+      "techniqueID": "W-T0102",
+      "tactic": "reconocimiento",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L4 Nube/API"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Search Open Technical Databases (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Estudiar documentación, ejemplos y repositorios de la plataforma WaaS para inferir endpoints, permisos y límites."
+    },
+    {
+      "techniqueID": "W-T0103",
+      "tactic": "reconocimiento",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Active Scanning (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Localizar incubadoras, BMS o controladores de perfusión accesibles desde internet mediante buscadores de dispositivos."
+    },
+    {
+      "techniqueID": "W-T0104",
+      "tactic": "reconocimiento",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L0 Humano/físico"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Gather Victim Identity Information (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Identificar investigadores con acceso a la plataforma a partir de redes profesionales, publicaciones y webs del grupo."
+    },
+    {
+      "techniqueID": "W-T0201",
+      "tactic": "acceso-inicial",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L4 Nube/API"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Valid Accounts (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Uso de credenciales robadas, reutilizadas o compartidas por todo el equipo del laboratorio."
+    },
+    {
+      "techniqueID": "W-T0202",
+      "tactic": "acceso-inicial",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L0 Humano/físico"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Phishing (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Señuelos temáticos: protocolos, colaboraciones, convocatorias, revisiones de artículos."
+    },
+    {
+      "techniqueID": "W-T0203",
+      "tactic": "acceso-inicial",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L5 Sustrato y cadena biológica"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Supply Chain Compromise (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Actualización o paquete troyanizado del software que controla el sistema MEA o sus dependencias de análisis."
+    },
+    {
+      "techniqueID": "W-T0204",
+      "tactic": "acceso-inicial",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "External Remote Services / Exploit Public-Facing Application"
+        }
+      ],
+      "score": 0,
+      "comment": "Acceso a panel web o servicio remoto de incubadora, BMS o microfluídica sin autenticación robusta."
+    },
+    {
+      "techniqueID": "W-T0205",
+      "tactic": "acceso-inicial",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Trusted Relationship (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Uso indebido del canal de soporte o mantenimiento del fabricante de los equipos."
+    },
+    {
+      "techniqueID": "W-T0206",
+      "tactic": "acceso-inicial",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L5 Sustrato y cadena biológica"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Irreversible"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Semanas"
+        },
+        {
+          "name": "Análogo",
+          "value": "Supply Chain Compromise (análogo conceptual)"
+        }
+      ],
+      "score": 1,
+      "comment": "Introducción de una línea celular mal identificada, contaminada o alterada que supera los controles rutinarios."
+    },
+    {
+      "techniqueID": "W-T0301",
+      "tactic": "ejecucion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L4 Nube/API"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Unauthorized Command Message (ICS)"
+        }
+      ],
+      "score": 0,
+      "comment": "Envío de patrones de estímulo con credenciales válidas, indistinguible a nivel de protocolo de un experimento real."
+    },
+    {
+      "techniqueID": "W-T0302",
+      "tactic": "ejecucion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L4 Nube/API"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Command and Scripting Interpreter (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Scripts compartidos o plantillas modificadas que ejecutan acciones no deseadas sobre la plataforma."
+    },
+    {
+      "techniqueID": "W-T0303",
+      "tactic": "ejecucion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Unauthorized Command Message (ICS)"
+        }
+      ],
+      "score": 0,
+      "comment": "Órdenes al controlador ambiental o de perfusión desde un origen no legítimo."
+    },
+    {
+      "techniqueID": "W-T0401",
+      "tactic": "persistencia",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L4 Nube/API"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Scheduled Task/Job (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Tareas que reactivan periódicamente un patrón de estímulos."
+    },
+    {
+      "techniqueID": "W-T0402",
+      "tactic": "persistencia",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L3 Decodificación"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Reversible"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Backdoor ML Model (ATLAS)"
+        }
+      ],
+      "score": 0,
+      "comment": "Alteración del modelo o la parametrización de lectura que sobrevive a reinicios y redespliegues."
+    },
+    {
+      "techniqueID": "W-T0403",
+      "tactic": "persistencia",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L2 Interfaz E/S"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Modify Program / System Firmware"
+        }
+      ],
+      "score": 0,
+      "comment": "Firmware alterado en el controlador del MEA que mantiene el control aunque se reinstale el software."
+    },
+    {
+      "techniqueID": "W-T0404",
+      "tactic": "persistencia",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L4 Nube/API"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Create Account / Valid Accounts (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Credenciales de servicio o tokens de API olvidados que mantienen el acceso."
+    },
+    {
+      "techniqueID": "W-T0501",
+      "tactic": "condicionamiento",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L5 Sustrato y cadena biológica"
+        },
+        {
+          "name": "Madurez",
+          "value": "Especulativo"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Parcial"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Días"
+        },
+        {
+          "name": "Análogo",
+          "value": "Poison Training Data (ATLAS, análogo conceptual)"
+        }
+      ],
+      "score": 2,
+      "comment": "Patrones repetidos que dejan en el cultivo una preferencia aprendida que persiste aunque se limpie todo el software."
+    },
+    {
+      "techniqueID": "W-T0502",
+      "tactic": "condicionamiento",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L5 Sustrato y cadena biológica"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Parcial"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Días"
+        },
+        {
+          "name": "Análogo",
+          "value": "Erode ML Model Integrity (ATLAS)"
+        }
+      ],
+      "score": 2,
+      "comment": "Borrar el entrenamiento acumulado sin matar el cultivo, de modo que parece fatiga o pérdida natural de rendimiento."
+    },
+    {
+      "techniqueID": "W-T0503",
+      "tactic": "condicionamiento",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L3 Decodificación"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Parcial"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Días"
+        },
+        {
+          "name": "Análogo",
+          "value": "Poison Training Data (ATLAS)"
+        }
+      ],
+      "score": 2,
+      "comment": "Alterar la señal de feedback que recibe el cultivo durante el entrenamiento para que aprenda la tarea equivocada."
+    },
+    {
+      "techniqueID": "W-T0504",
+      "tactic": "condicionamiento",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L5 Sustrato y cadena biológica"
+        },
+        {
+          "name": "Madurez",
+          "value": "Especulativo"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Parcial"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Semanas"
+        },
+        {
+          "name": "Análogo",
+          "value": "Craft Adversarial Data (ATLAS, análogo conceptual)"
+        }
+      ],
+      "score": 1,
+      "comment": "Reducir la respuesta de una región o canal a ciertas entradas para crear un punto ciego funcional."
+    },
+    {
+      "techniqueID": "W-T0601",
+      "tactic": "evasion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Irreversible"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Días"
+        },
+        {
+          "name": "Análogo",
+          "value": "Modify Parameter / Spoof Reporting Message (ICS)"
+        }
+      ],
+      "score": 2,
+      "comment": "Desviación gradual de parámetros ambientales que el personal atribuye a variabilidad entre lotes o envejecimiento del cultivo."
+    },
+    {
+      "techniqueID": "W-T0602",
+      "tactic": "evasion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Spoof Reporting Message (ICS)"
+        }
+      ],
+      "score": 0,
+      "comment": "Mostrar valores normales mientras las condiciones reales cambian, al estilo de Stuxnet."
+    },
+    {
+      "techniqueID": "W-T0603",
+      "tactic": "evasion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "—"
+        }
+      ],
+      "score": 0,
+      "comment": "Mantener cada cambio dentro de la tolerancia para no disparar alarmas, acumulando efecto."
+    },
+    {
+      "techniqueID": "W-T0604",
+      "tactic": "evasion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L5 Sustrato y cadena biológica"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Masquerading (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Hacer coincidir el efecto con cambios de lote de medio o de células para atribuirlo a variabilidad natural."
+    },
+    {
+      "techniqueID": "W-T0605",
+      "tactic": "evasion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L4 Nube/API"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Indicator Removal (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Eliminar o modificar logs de estimulación, accesos o telemetría."
+    },
+    {
+      "techniqueID": "W-T0701",
+      "tactic": "movimiento-lateral",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Remote Services (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Uso de un equipo comprometido de oficina para alcanzar la red donde están los sistemas de soporte vital."
+    },
+    {
+      "techniqueID": "W-T0702",
+      "tactic": "movimiento-lateral",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L2 Interfaz E/S"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Remote Services / Lateral Tool Transfer"
+        }
+      ],
+      "score": 0,
+      "comment": "Del PC de adquisición al controlador del MEA o a otros instrumentos conectados."
+    },
+    {
+      "techniqueID": "W-T0703",
+      "tactic": "movimiento-lateral",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L4 Nube/API"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Exploitation for Privilege Escalation (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Pasar de la cuenta de un cliente a cultivos o datos de otros clientes en una plataforma compartida."
+    },
+    {
+      "techniqueID": "W-T0801",
+      "tactic": "inhibicion-seguridad",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Modify Alarm Settings (ICS)"
+        }
+      ],
+      "score": 0,
+      "comment": "Ampliar los rangos tolerados para que una condición peligrosa no genere alarma."
+    },
+    {
+      "techniqueID": "W-T0802",
+      "tactic": "inhibicion-seguridad",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Modify Program (ICS)"
+        }
+      ],
+      "score": 0,
+      "comment": "Desactivar o reescribir la lógica que impide sobrepasar condiciones de viabilidad."
+    },
+    {
+      "techniqueID": "W-T0803",
+      "tactic": "inhibicion-seguridad",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Demostrado (análogo)"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Alarm Suppression / Block Reporting Message (ICS)"
+        }
+      ],
+      "score": 0,
+      "comment": "Impedir que las alarmas lleguen al personal (correo, SMS, panel)."
+    },
+    {
+      "techniqueID": "W-T0804",
+      "tactic": "inhibicion-seguridad",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L2 Interfaz E/S"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Impair Defenses (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Eliminar topes de amplitud, frecuencia o duración aplicados solo por software."
+    },
+    {
+      "techniqueID": "W-T0901",
+      "tactic": "manipulacion-proceso-biologico",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Irreversible"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Horas"
+        },
+        {
+          "name": "Análogo",
+          "value": "Modify Parameter (ICS)"
+        }
+      ],
+      "score": 3,
+      "comment": "Alterar las condiciones de las que depende la viabilidad del cultivo."
+    },
+    {
+      "techniqueID": "W-T0902",
+      "tactic": "manipulacion-proceso-biologico",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Irreversible"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Horas"
+        },
+        {
+          "name": "Análogo",
+          "value": "Manipulation of Control (ICS)"
+        }
+      ],
+      "score": 3,
+      "comment": "Modificar el funcionamiento de bombas o microfluídica que alimentan el cultivo."
+    },
+    {
+      "techniqueID": "W-T0903",
+      "tactic": "manipulacion-proceso-biologico",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L2 Interfaz E/S"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Irreversible"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Horas"
+        },
+        {
+          "name": "Análogo",
+          "value": "Manipulation of Control (ICS)"
+        }
+      ],
+      "score": 3,
+      "comment": "Aplicar estímulos fuera del rango seguro hasta dañar el tejido."
+    },
+    {
+      "techniqueID": "W-T0904",
+      "tactic": "manipulacion-proceso-biologico",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Irreversible"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Días"
+        },
+        {
+          "name": "Análogo",
+          "value": "Modify Parameter (ICS)"
+        }
+      ],
+      "score": 2,
+      "comment": "Omitir o retrasar cambios de medio u otras tareas automatizadas de mantenimiento."
+    },
+    {
+      "techniqueID": "W-T0905",
+      "tactic": "manipulacion-proceso-biologico",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Irreversible"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Días"
+        },
+        {
+          "name": "Análogo",
+          "value": "Manipulation of Control (ICS)"
+        }
+      ],
+      "score": 2,
+      "comment": "Interferir en flujo de aire, filtración o accesos para favorecer una contaminación."
+    },
+    {
+      "techniqueID": "W-T1001",
+      "tactic": "recoleccion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L2 Interfaz E/S"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Data from Information Repositories (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Acceso masivo a las grabaciones de actividad del cultivo."
+    },
+    {
+      "techniqueID": "W-T1002",
+      "tactic": "recoleccion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L5 Sustrato y cadena biológica"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Data from Information Repositories (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Obtención de datos del donante y de la línea celular (datos genéticos, art. 9 RGPD)."
+    },
+    {
+      "techniqueID": "W-T1003",
+      "tactic": "recoleccion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L3 Decodificación"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Data from Information Repositories (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Copia de pesos, configuración y código de la capa de lectura."
+    },
+    {
+      "techniqueID": "W-T1004",
+      "tactic": "recoleccion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L4 Nube/API"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Data from Information Repositories (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Obtención de los protocolos que constituyen la propiedad intelectual del laboratorio."
+    },
+    {
+      "techniqueID": "W-T1101",
+      "tactic": "exfiltracion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L4 Nube/API"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Exfiltration Over Web Service (Enterprise)"
+        }
+      ],
+      "score": 0,
+      "comment": "Uso de las funciones legítimas de exportación para sacar datos."
+    },
+    {
+      "techniqueID": "W-T1102",
+      "tactic": "exfiltracion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L3 Decodificación"
+        },
+        {
+          "name": "Madurez",
+          "value": "Especulativo"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "Exfiltration via ML Inference API (ATLAS)"
+        }
+      ],
+      "score": 0,
+      "comment": "Reconstruir lo aprendido por el sistema consultándolo de forma masiva."
+    },
+    {
+      "techniqueID": "W-T1103",
+      "tactic": "exfiltracion",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L1 Soporte vital"
+        },
+        {
+          "name": "Madurez",
+          "value": "Especulativo"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "No aplica"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "—"
+        }
+      ],
+      "score": 0,
+      "comment": "Inferir actividad o resultados a partir del consumo energético o de la telemetría de equipos de soporte."
+    },
+    {
+      "techniqueID": "W-T1201",
+      "tactic": "impacto",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L5 Sustrato y cadena biológica"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Irreversible"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Horas"
+        },
+        {
+          "name": "Análogo",
+          "value": "Loss of Availability / Data Destruction"
+        }
+      ],
+      "score": 3,
+      "comment": "Pérdida total del sustrato vivo."
+    },
+    {
+      "techniqueID": "W-T1202",
+      "tactic": "impacto",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L3 Decodificación"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Parcial"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Días"
+        },
+        {
+          "name": "Análogo",
+          "value": "Manipulation of View (ICS) / Data Manipulation (Enterprise)"
+        }
+      ],
+      "score": 2,
+      "comment": "El sistema sigue funcionando pero entrega resultados manipulados que nadie cuestiona."
+    },
+    {
+      "techniqueID": "W-T1203",
+      "tactic": "impacto",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L5 Sustrato y cadena biológica"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Parcial"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Días"
+        },
+        {
+          "name": "Análogo",
+          "value": "Data Destruction (Enterprise)"
+        }
+      ],
+      "score": 2,
+      "comment": "Se pierden meses de entrenamiento aunque el cultivo sobreviva."
+    },
+    {
+      "techniqueID": "W-T1204",
+      "tactic": "impacto",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L5 Sustrato y cadena biológica"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Irreversible"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "—"
+        }
+      ],
+      "score": 0,
+      "comment": "Divulgación de datos del donante; el daño a su privacidad no tiene vuelta atrás."
+    },
+    {
+      "techniqueID": "W-T1205",
+      "tactic": "impacto",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L4 Nube/API"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Irreversible"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "No aplica"
+        },
+        {
+          "name": "Análogo",
+          "value": "—"
+        }
+      ],
+      "score": 0,
+      "comment": "Pérdida de protocolos, modelos o know-how del laboratorio."
+    },
+    {
+      "techniqueID": "W-T1206",
+      "tactic": "impacto",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L0 Humano/físico"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Parcial"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Semanas"
+        },
+        {
+          "name": "Análogo",
+          "value": "—"
+        }
+      ],
+      "score": 1,
+      "comment": "Sanciones, pérdida de financiación o de confianza tras un incidente."
+    },
+    {
+      "techniqueID": "W-T1207",
+      "tactic": "impacto",
+      "enabled": true,
+      "showSubtechniques": false,
+      "metadata": [
+        {
+          "name": "Capa",
+          "value": "L5 Sustrato y cadena biológica"
+        },
+        {
+          "name": "Madurez",
+          "value": "Plausible"
+        },
+        {
+          "name": "Reversibilidad",
+          "value": "Irreversible"
+        },
+        {
+          "name": "Tiempo hasta el impacto",
+          "value": "Horas"
+        },
+        {
+          "name": "Análogo",
+          "value": "Data Destruction (Enterprise)"
+        }
+      ],
+      "score": 3,
+      "comment": "Destrucción de cultivos derivados de un donante cuya fuente ya no está disponible."
+    }
+  ],
+  "legendItems": [
+    {
+      "label": "Horas",
+      "color": "#fb923c"
+    },
+    {
+      "label": "Días",
+      "color": "#fde047"
+    },
+    {
+      "label": "Semanas",
+      "color": "#bfdbfe"
+    },
+    {
+      "label": "No aplica",
+      "color": "#ffffff"
+    }
+  ],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#1f2937",
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false,
+  "selectVisibleTechniques": false,
+  "metadata": [
+    {
+      "name": "Versión WAM",
+      "value": "0.1"
+    },
+    {
+      "name": "Repositorio",
+      "value": "https://github.com/TU_USUARIO/wam"
+    }
+  ],
+  "links": [
+    {
+      "label": "Repositorio WAM",
+      "url": "https://github.com/TU_USUARIO/wam"
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#bfdbfe",
+      "#fde047",
+      "#fb923c",
+      "#dc2626"
+    ],
+    "minValue": 0,
+    "maxValue": 4
+  }
+}
